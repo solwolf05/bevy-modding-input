@@ -1,0 +1,9 @@
+[package]
+name = "bevy-modding-input"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bevy = { version = "0.18", default-features = false, features = ["bevy_window", "serialize"] }
+bevy-modding = { version = "*", path = "../bevy-modding" }
+serde = { version = "1.0.228", features = ["derive"] }
